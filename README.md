@@ -1,0 +1,1 @@
+This repo stores images and links for partnerships/sponsorships
