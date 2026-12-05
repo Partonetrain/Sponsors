@@ -36,12 +36,6 @@ ___
 
 Need a server? Consider Shockbyte!
 
-[![Shockbyte](https://raw.githubusercontent.com/Partonetrain/Sponsors/refs/heads/main/Shockbyte/shockbyte-banner-train_4.png)](https://shockbyte.com/partner/partonetrain)
-
-___
-
-Need a server? Consider Shockbyte!
-
 [![Shockbyte](https://raw.githubusercontent.com/Partonetrain/Sponsors/refs/heads/main/Shockbyte/shockbyte-banner-train_5.png)](https://shockbyte.com/partner/partonetrain)
 
 ___
